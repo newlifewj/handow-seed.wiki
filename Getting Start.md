@@ -3,7 +3,7 @@ Assuming the SHM server (an instance of **handow-seed** project) is running loca
 
 ## Step1 - Create a story file
 
-Open the **Edit** dashboard, the resource explorer is showing as left panel. User the right-click menu to add a New File, e.g., _ggEssential.feature_. The the blank new file will be opened in the Editor.
+Open the **Edit** dashboard, the resource explorer is showing as left panel. Use the right-click menu to add a New File, e.g., _ggEssential.feature_. Then the blank new file will be opened in the Editor.
 
 ## Step2 - Add scenarios, steps and parameters
 
@@ -38,13 +38,13 @@ And I can see the input {selector: "Translate_Box"} value equals {text: "Source_
 
 ## Step3 - Run the story
 
-Navigate the **Runner** dashboard, choose _ggEssential.feature_ file from left explorer tree and open it in runner workspace. The story is renfered to a 'Graphic Tree'. Click the **Run** button and watch 'the tree is burning'.
+Navigate the **Runner** dashboard, choose _ggEssential.feature_ file from left explorer tree and open it in runner workspace. The story is rendered to a 'Graphic Tree'. Click the **Run** button and watch 'the tree is burning'.
 
 ## Step4 - Review the report
 
-After the story running finished, click the tree and open new tab to show the test result. Or navigate to **Repor** render dashboard directly, choose the latest report to see the result.
+After the story running finished, click the tree and open new tab to show the test result. Or navigate to **Report** dashboard directly, choose the latest report to see the result currently.
 
-> The latest record is that one at the root of the reports explorer, all previous reports are saved into _archives/_ folfer.
+> The latest record is that one at the root of the reports explorer, all previous reports are saved into _archives/_ folder.
 
 ## Related documents
 
