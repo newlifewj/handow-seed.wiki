@@ -1,5 +1,5 @@
 
-Assuming the SHM server (an instance of **handow-seed** project) is running locally, you can try to create a test story and run it now. The story will test the essential behaviors of Google Search and Google Translate. 
+Assuming the SHM server (an instance of **handow-seed** project [README](https://github.com/newlifewj/handow-seed)) is running locally, you can try to create a test story and run it now. The story will test the essential behaviors of Google Search and Google Translate. 
 
 ## Step1 - Create a story file
 
