@@ -7,7 +7,7 @@ As in most E2E test framework, story (or test suite) is the basic runnable unit 
 
 For example, the _login.feature_ file is a valid story including 4 scenarios and it is tagged with "form" and "admin" keywords.
 
-```gerhkin
+```gherkin
     @tags: ["form", "admin"]
 
     @scenario: Open the Login form
@@ -37,7 +37,7 @@ A scenario is the smallest test operation in Handow engine.
 
 A valid scenarion example, it is a scenario in the **handow-seed** demo story - *form_1.feature*_*.
 
-```gerhkin
+```gherkin
 @scenario: Submit the form and verify message in different modes
 @skip: (this.Skip_Form)
 When I click {selector: "Submit_Button"}
