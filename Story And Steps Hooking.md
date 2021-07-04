@@ -30,7 +30,7 @@ For example, the _login.feature_ file is a valid story including 4 scenarios and
 A scenario is the smallest test operation in Handow engine.
 
 + A scenario has a label annotated with **@scenario:**.
-+ A scenario could be skipped by evaluating condition expression in run-time, which is annotated with **@skip: ()**.
++ A scenario could be skipped (except the **Given scenario**) by evaluating condition expression in run-time, which is annotated with **@skip: ()**.
 + A scenario must include **Action** steps (Given/When ...) and **Verification** steps (Then ...).
 + In a scenario, all **Action** steps should be ahead of all **Verification** steps.
 + Parameters could be attached in the end of a scenario, which is annotated with **@parameters: [{...}, ...]**.
