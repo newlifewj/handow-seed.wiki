@@ -22,6 +22,7 @@ Then I can see {selector: "An_Image"} presented
         An_Image: "//img"
     }
 ]
+
 @scenario: Navigate to Google Translate
 When I go to {url: "Google_Translate"}
 And I wait all pending requests resolved
