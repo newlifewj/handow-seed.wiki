@@ -25,7 +25,7 @@ For example, the _login.feature_ file is a valid story including 4 scenarios and
 
 > We will use the *form_1.feature* as an example to invegate story syntax, which is a demo story in **handow-seed** project.
 
-## Scenario Syntax
+## Scenario syntax
 
 A scenario is the smallest test operation in Handow engine.
 
@@ -54,7 +54,7 @@ And I can see {selector: "Feedback_Message"} showing {text: "Success_Secured"} @
 ]
 ```
 
-## Steps Hooking
+## Steps hooking
 
 The statement lines in a scenario are test-steps, e.g., *When I click {selector: "Submit_Button"}*. The literal statement is a label hooking a **step function**. When a scenario is evaluated by story runner, all the steps are called in sequential with the passed parameters. Along with each step executing, the test result is written to current record.
 
@@ -87,4 +87,12 @@ Please read the tech topic if you have these questions.
 + What is the valid expression for **@skip: ()** condition?
 + Can I customize the labels of the built-in steps?
 + Why the steps are trivial and verbose?
+
+## Related documents
+
+[Steps Library](https://github.com/newlifewj/handow/wiki/Steps-Library)
+
+[Parameters](https://github.com/newlifewj/handow/wiki/Parameters)
+
+[Design Test Plan](https://github.com/newlifewj/handow/wiki/Design-Test-Plan)
 
