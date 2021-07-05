@@ -11,6 +11,8 @@ Except populating steps arguments, parameters can also be refered by running con
 
 ## Scenario parameters
 
+The scenario parameters are optionally declared under any 'When' step, and the only purpose is populating the steps arguments in current scenario with highest priority.
+
 ```gherkin
 @scenario: Person age validation
 @skip: (this.Person_Private)
@@ -30,21 +32,45 @@ Then I can see {selector: "Validate_Error"} presented @skip: (this.Hide_Message)
 ]
 ```
 
+> The scenario parameters should be primitive data type like boolean, number and string. For Object type parameters, they must be declared in global parameter files.
+
 ### Step arguments populating
 
-### Scenario looping
+The prototype step label looks like this, e.g.,
 
+```gherkin
+When I enter {value} to {selector}
+```
 
-
-### @skip condition
+Developes need to attach parameters to the scenario and pass the parameter keys to step arguments.
 
 ## Story parameters
 
-> Multiple parameters on 'Given' scenario will loop whole story
+The parameters in the 'Given' scanario are special. They have the story scope availabe to all scenarios in current story - except they are overridden in a 'When' scenario. 
+
+### Scenario looping
+
+The parameters is an array of objects. The scenario will be iterated by parameters in run time. So a scenario is looping muti-times if its parameters length more than 1. As for the 'Given' scenario, its parameters will loop whole story instead of that 'Given' scenario.
+
+Investigate the _form_1.feature_ and its test report in a [Live Demo](http://demo.shm.handow.org/reports)
+
+### @skip condition
+
+The parameters are also refered by the condition expression in **@skip: (** _Expression_ **)**.
+
++ **@skip: (** _Expression_ **)** can only refer parameters in parent scopes. That means the @skip on scenario cannot access current **Scenario parameters**, but the @skips on a step can access all available parameters of current scenario.
++ The condition expression must be Boolean computed with Arithmatic, Compare or Logic operators.
++ You cannot skip a story, cannot skip all 'When' steps or all 'Then' steps in a scenario.
 
 ## Stage parameters
 
+Refer [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan) to see parameters in stage object.
+
 ## Global params file
+
+Some parameters will be reused by multiple stories, or not primitive data type, e.g., a XHR object. We can declare these parameters in _.params.js_ files available to all stories to keep them tidy. There could be multiple parameter files defined under _params/_ folder.
+
+
 
 ## Related documnets
 
