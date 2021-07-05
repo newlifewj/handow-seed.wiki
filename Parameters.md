@@ -9,5 +9,44 @@ The priority order of the different scoped parameters in upper list is form high
 
 Except populating steps arguments, parameters can also be refered by running control, e.g., refered by **@skip()** evaluation on scenarios and steps.
 
+## Scenario parameters
 
+```gherkin
+@scenario: Person age validation
+@skip: (this.Person_Private)
+When I enter {value: "Age_Value"} to {selector: "Age_Input"}
+Then I can see {selector: "Validate_Error"} presented @skip: (this.Hide_Message)
+@parameters: [
+    {
+        Age_Value: 17,
+        Age_Input: "#form-input-age",
+        Validate_Error: "#age-validation"
+    },
+    {
+        Age_Value: 69,
+        Age_Input: "#form-input-age",
+        Validate_Error: "#age-validation"
+    }
+]
+```
+
+### Step arguments populating
+
+### Scenario looping
+
+
+
+### @skip condition
+
+## Story parameters
+
+> Multiple parameters on 'Given' scenario will loop whole story
+
+## Stage parameters
+
+## Global params file
+
+## Related documnets
+
++ [Selectors](https://github.com/newlifewj/handow-seed/wiki/Selectors)
 
