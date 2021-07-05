@@ -68,11 +68,13 @@ Refer [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Te
 
 ## Global params file
 
-Some parameters will be reused by multiple stories, or not primitive data type, e.g., a XHR object. We can declare these parameters in _.params.js_ files available to all stories to keep them tidy. There could be multiple parameter files defined under _params/_ folder.
+Some parameters will be reused by multiple stories, or not primitive data type, e.g., a XHR object. We can declare these parameters in _.params.js_ files available to all stories to keep them tidy. There could be multiple parameter files defined under _params/_ folder. The global parameters could be overridden by parameters decleared in stages, storis and scenarios.
 
-
+Users can browse all global parameters by the right panel of the **Edit** dashboard in SHM UI.
 
 ## Related documnets
 
++ [Story And Steps Hooking](https://github.com/newlifewj/handow-seed/wiki/Story-And-Steps-Hooking)
 + [Selectors](https://github.com/newlifewj/handow-seed/wiki/Selectors)
++ [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan)
 
