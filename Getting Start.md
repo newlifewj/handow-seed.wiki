@@ -3,7 +3,7 @@ Assuming the SHM server (an instance of **handow-seed** project [README](https:/
 
 ## Step1 - Create a story file
 
-Open the **Edit** dashboard, the resource explorer is showing as left panel. Use the right-click menu to add a New File, e.g., _ggEssential.feature_. Then the blank new file will be opened in the Editor.
+Open the **Edit** dashboard, the resource explorer is showing as left panel. Use the right-click menu to add a New File under _stories/_ folder, e.g., _ggEssential.feature_. Then the blank new file will be opened in the Editor.
 
 ## Step2 - Add scenarios, steps and parameters
 
