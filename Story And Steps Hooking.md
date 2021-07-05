@@ -90,9 +90,9 @@ Please read the tech topic if you have these questions.
 
 ## Related documents
 
-[Steps Library](https://github.com/newlifewj/handow/wiki/Steps-Library)
+[Steps Library](https://github.com/newlifewj/handow-seed/wiki/Steps-Library)
 
-[Parameters](https://github.com/newlifewj/handow/wiki/Parameters)
+[Parameters](https://github.com/newlifewj/handow-seed/wiki/Parameters)
 
-[Design Test Plan](https://github.com/newlifewj/handow/wiki/Design-Test-Plan)
+[Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan)
 

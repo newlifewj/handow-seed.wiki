@@ -49,11 +49,11 @@ After the story running finished, click the tree and open new tab to show the te
 
 ## Related documents
 
-[Story And Steps Hooking](https://github.com/newlifewj/handow/wiki/Story-And-Steps-Hooking)
+[Story And Steps Hooking](https://github.com/newlifewj/handow-seed/wiki/Story-And-Steps-Hooking)
 
-[Steps Library](https://github.com/newlifewj/handow/wiki/Steps-Library)
+[Steps Library](https://github.com/newlifewj/handow-seed/wiki/Steps-Library)
 
-[Parameters](https://github.com/newlifewj/handow/wiki/Parameters)
+[Parameters](https://github.com/newlifewj/handow-seed/wiki/Parameters)
 
 
 

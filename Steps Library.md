@@ -23,6 +23,6 @@ The **@skip: ()** can make a step conditional according to current parameters. B
 
 ## Related documents
 
-[Parameters](https://github.com/newlifewj/handow/wiki/Parameters)
+[Parameters](https://github.com/newlifewj/handow-seed/wiki/Parameters)
 
-[Custom Steps](https://github.com/newlifewj/handow-seed/wiki/Custom-Step)
+[Custom Steps](https://github.com/newlifewj/handow-seed/wiki/Custom-Steps)
