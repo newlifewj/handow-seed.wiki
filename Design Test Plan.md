@@ -9,7 +9,7 @@ Run a specific story is just required in local developing stage, Handow always c
 + Handow scheduler can dispatch plans running
 + The report package is created for a plan after plan running.
 
-Developers can add a plan file directly under the *project/* root.
+Developers can add a plan file directly under the *project/* root. The Editor in **Edit** dashboard can create, edit or delete a plan.
 
 ```json
     {
@@ -75,6 +75,8 @@ Above the plan, Handow provide **scheduler** to run multiple plans in one test c
 
 ## Plan tree
 
+When a plan is opened in **Runner** locally, it is rendered into a graphic tree to make the stages, stories, scenarios and looping instutive. Handow provide realtime monitor by watching the plan tree status updating dynamically.
+
 ## Related documents
 
-[Scheduler](https://github.com/newlifewj/handow-seed/wiki/Scheduler)
+[Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment And Auto Run)
