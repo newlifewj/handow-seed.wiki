@@ -111,7 +111,7 @@ Specify plan groups with starting time, so these plans will run automatically on
 
 ### Http trigger
 
-The test server will listen to a http call, and then run the plans specified in the http request.
+The test server will listen to a http call, and then run the plans specified in the http request. SHM in this mode could be integrated with the CI/CD pipeline, you can control the test running on demand. 
 
 ## Related documents
 
