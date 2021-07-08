@@ -6,5 +6,5 @@
 + [Selectors](https://github.com/newlifewj/handow-seed/wiki/Selectors)
 + [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan)
 + [Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
-+ [Parameters](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
++ [SHM Setting](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
 
