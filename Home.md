@@ -5,6 +5,6 @@
 + [Parameters](https://github.com/newlifewj/handow-seed/wiki/Parameters)
 + [Selectors](https://github.com/newlifewj/handow-seed/wiki/Selectors)
 + [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan)
-+ [Test schedule And Pipeline Integration](https://github.com/newlifewj/handow-seed/wiki/Test-schedule-And-Pipeline-Integration)
++ [Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
 + [Parameters](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
 
