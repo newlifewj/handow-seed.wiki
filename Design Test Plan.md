@@ -79,5 +79,5 @@ When a plan is opened in **Runner** locally, it is rendered into a graphic tree 
 
 ## Related documents
 
-[Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment And Auto Run)
+[Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
 

@@ -7,4 +7,5 @@
 + [Design Test Plan](https://github.com/newlifewj/handow-seed/wiki/Design-Test-Plan)
 + [Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
 + [SHM Setting](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
++ [Test Report And Archives](https://github.com/newlifewj/handow-seed/wiki/Test-Report-And-Archives)
 
