@@ -1,3 +1,3 @@
 Selectors are most frequently used parameters in test story. Most test steps, either actions or verifications, need to interact with elements in current page. So the step need the selector to locate right element, e.g., get the button reference for step: _When I click {selector}_.
 
-Handow support 2 selector types, **CSS Selector** and **Xpath Selector**. Please read [Selector Specification](https://github.com/newlifewj/handow/wiki/Selector-Specification) for details.
+Handow support 2 selector types, **CSS Selector** and **XPath Selector**. Please read [Selector Specification](https://github.com/newlifewj/handow/wiki/Selector-Specification) for details.

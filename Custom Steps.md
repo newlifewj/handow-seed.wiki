@@ -8,11 +8,11 @@ There are 2 files defined in **handow-seed** project, _/project/steps/actSteps.s
 
 ## Customize labels of built-in steps
 
-In fact, you cannot change the label of a built-in step. But you can copy a built-in step function and paste it to relevant custom step file and then refactor its label. These "twins-steps" have same functions but with different labels, you change choose the custom label to scaffold your stories.
+In fact, you cannot change the label of a built-in step. But you can copy a built-in step function and paste it to relevant custom step file and then refactor its label. These "twins-steps" have same functions but with different labels, you can choose the custom label to scaffold your stories.
 
 ## Create new steps
 
-You have write code to add a step function to relevant custom step file. It should be easy if you write code by simulating the existed steps. Refer [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification) to learn how to write a step.
+Developers have to write code to add a step function to relevant custom step file. It should be easy if you write code by simulating the existed steps. Refer [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification) to learn how to write a step.
 
 ## Join multiplle steps
 
@@ -24,6 +24,6 @@ This is similar with creating a new step. The difference is all the code is avai
 + [Story And Steps Hooking](https://github.com/newlifewj/handow-seed/wiki/Story-And-Steps-Hooking)
 + [Step Specification](https://github.com/newlifewj/handow/wiki/Step-Specification)
 
-> Before adding new steps, developers should know something abot the [Handow Engine](https://github.com/newlifewj/handow)
+> Before adding new steps, developers should know the [Handow Engine](https://github.com/newlifewj/handow)
 
 

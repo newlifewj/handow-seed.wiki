@@ -63,7 +63,7 @@ For example, the following config is added to a plan. That plan will always use 
 }
 ```
 
-Read the [Handow config document](https://github.com/newlifewj/handow/wiki/Config) to know all the configurable items.
+Read the [Handow config document](https://github.com/newlifewj/handow/wiki/Configurations) to know all the configurable items.
 
 ## Multiple plans
 
