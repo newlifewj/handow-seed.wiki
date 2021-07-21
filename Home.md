@@ -8,4 +8,5 @@
 + [Deployment And Auto Run](https://github.com/newlifewj/handow-seed/wiki/Deployment-And-Auto-Run)
 + [SHM Setting](https://github.com/newlifewj/handow-seed/wiki/SHM-Setting)
 + [Test Report And Archives](https://github.com/newlifewj/handow-seed/wiki/Test-Report-And-Archives)
++ [VSCODE IDE Support](https://github.com/newlifewj/handow-seed/wiki/VSCODE-IDE-Support)
 
