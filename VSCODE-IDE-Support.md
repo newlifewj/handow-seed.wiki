@@ -1,4 +1,4 @@
-Although the admin users can maintain the stories with the **Edit** dashboard online quickly, but Handow playwrights should use an IDE as developing tool. The **handow-seed** project provides a **VSCODE** extension work arround the story validation and completion.
+Although the admin users can maintain stories with the **Edit** dashboard online quickly, but Handow 'playwrights' should use an IDE as developing tool. The **handow-seed** project provides a **VSCODE** extension to work arround the story completion and validation.
 
 Install **Cucumber (Gherkin) Full Support** extension to Vscode (_File - Preference - Extension..._), and run following command in the project root to install **handow-story-support** package:
 

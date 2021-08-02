@@ -1,10 +1,10 @@
-As others we applications, the project should be stored in a remote repository and deployed to a remote server. So that the team can colabourate on the test project. The remote server can perform auto-testing periodically, and even join the appication CI/CD pipeline.
+As other applications, the project should be stored in a remote repository and deployed to a remote server. So that the team can colabourate on the test project. The remote server can perform auto-testing periodically, and even join the appication CI/CD pipeline.
 
 ## Push the test project to VCS repository
 
 The **handow-seed** project is an opensource project on Github. You just need adjust it a little bit, e.g., change the project name, and push the project to your own repository. That's it, the team can work on the project now.
 
-## Deploy the test server to cloud
+## Deploy the test server to a VM
 
 Normally, the test server is installed to a cloud VM and continue updated with target application developing. It is recommended to implement your application CI/CD solution to deploy the E2E project. As a reference, here it is how to deploy it manually on the Ubuntu VM. Assumin we have prepared to deploy the Handow E2E project:
 
@@ -111,7 +111,25 @@ Specify plan groups with starting time, so these plans will run automatically on
 
 ### Http trigger
 
-The test server will listen to a http call, and then run the plans specified in the http request. SHM in this mode could be integrated with the CI/CD pipeline, you can control the test running on demand. 
+The test server will listen to a http call, and then run the plans specified in the http request. SHM in this mode could be integrated with the CI/CD pipeline, you can control the test running on demand.
+
+## Deploy test application with docker container
+
+The **handow-seed** project provide a **Dockerfile** for running test app with docker. Users can build the image under the root of the test project, either in current VM or in other machine:
+
+```bash
+# E.g. docker build -t my-uat
+$ docker build -t [image-name] .
+```
+
+Then run the image on VM with docker:
+
+```bash
+# E.g. docker run -dp 3333:80 my-uat
+$ docker run -dp [host-port]:80 [image-name]
+```
+
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) The **Dockerfile** existed in **handow-seed** can build the image only for Chromium supporting. Users can try using Windows container to get all browsers support.
 
 ## Related documents
 
